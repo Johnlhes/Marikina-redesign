@@ -127,12 +127,21 @@
 
   const copyStatus = document.getElementById('copy-status');
   document.querySelectorAll('[data-copy]').forEach((button) => {
+    const labelSpan = button.querySelector('span');
+    const defaultLabel = labelSpan ? labelSpan.textContent : '';
+
     button.addEventListener('click', async () => {
       const number = button.dataset.copy;
       try {
         await navigator.clipboard.writeText(number);
         if (copyStatus) {
           copyStatus.textContent = `Copied hotline ${number} to clipboard.`;
+        }
+        if (labelSpan) {
+          labelSpan.textContent = 'Copied!';
+          setTimeout(() => {
+            labelSpan.textContent = defaultLabel;
+          }, 2000);
         }
       } catch {
         if (copyStatus) {

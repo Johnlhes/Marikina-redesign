@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Official portal redesign for the City Government of Marikina. Access Online Payments, BPLO Business Permits, Marikina e-Concern, Citizen's Charter, Rescue 161 hotlines, and verified city advisories.">
-  <title>City Government of Marikina | Official Digital Portal</title>
+  <meta name="description" content="Official Portal of the City Government of Marikina. Access online tax payments, business permit applications, citizen reporting through Marikina e-Concern, official city issuances, and 24/7 Rescue 161 emergency services.">
+  <title>City Government of Marikina | Official Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -16,11 +16,7 @@
   <div class="emergency-bar" role="region" aria-label="Emergency Hotlines">
     <div class="container emergency-bar__inner">
       <span class="emergency-bar__badge">
-        <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
-          <line x1="12" y1="9" x2="12" y2="13"/>
-          <line x1="12" y1="17" x2="12.01" y2="17"/>
-        </svg>
+        <span class="live-dot" aria-hidden="true"></span>
         24/7 RESCUE 161
       </span>
       <p class="emergency-bar__text">
@@ -118,11 +114,11 @@
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
               <path d="m9 12 2 2 4-4"/>
             </svg>
-            Shoe Capital of the Philippines · Disciplined &amp; Resilient
+            City of Marikina · Shoe Capital of the Philippines
           </p>
-          <h1 id="hero-heading" class="hero__title">Modern, Transparent Services for Every Marikeño.</h1>
+          <h1 id="hero-heading" class="hero__title">Official Portal of the City Government of Marikina</h1>
           <p class="hero__lead">
-            Pay Real Property Taxes online, renew business permits with BPLO, report public concerns via Marikina e-Concern, and reach Rescue 161 in one tap.
+            Access online tax payments, business permit applications, citizen reporting through Marikina e-Concern, official city issuances, and 24/7 Rescue 161 emergency services.
           </p>
 
           <form class="hero-search" id="service-search-form" role="search" aria-label="Search Marikina city services">
@@ -136,13 +132,13 @@
                 type="search"
                 id="service-search"
                 class="hero-search__input"
-                placeholder="Search services (e.g., tax, business permit, e-Concern, forms)..."
+                placeholder="Search services (e.g., property tax, BPLO, e-Concern, forms)..."
                 autocomplete="off"
               >
               <button type="submit" class="btn btn--primary hero-search__btn">Find Service</button>
             </div>
             <div class="quick-chips" aria-label="Popular searches">
-              <span class="quick-chips__label">Popular:</span>
+              <span class="quick-chips__label">Quick access:</span>
               <button type="button" class="chip-btn" data-quick-search="tax">Property Tax</button>
               <button type="button" class="chip-btn" data-quick-search="business">BPLO Permit</button>
               <button type="button" class="chip-btn" data-quick-search="e-concern">e-Concern</button>
@@ -159,12 +155,12 @@
               alt=""
               aria-hidden="true"
               class="hero__card-seal"
-              width="42"
-              height="42"
+              width="44"
+              height="44"
             >
             <div>
               <h2 class="hero__card-title">Marikina City Hall</h2>
-              <p class="hero__card-sub">Office of the City Mayor · Maan Teodoro</p>
+              <p class="hero__card-sub">Office of the City Mayor · Hon. Maan Teodoro</p>
             </div>
           </div>
 
@@ -224,25 +220,59 @@
       </div>
     </section>
 
-    <section class="stats-strip" aria-label="City Portal Highlights">
+    <section class="stats-strip" aria-label="City Reference Highlights">
       <div class="container">
         <div class="stats-grid">
           <div class="stat-item">
-            <span class="stat-item__value">16</span>
-            <span class="stat-item__label">Barangays Served (Districts I &amp; II)</span>
+            <div class="stat-item__icon stat-item__icon--blue" aria-hidden="true">
+              <svg class="icon icon--sm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <span class="stat-item__value">16</span>
+              <span class="stat-item__label">Barangays (Districts I &amp; II)</span>
+            </div>
           </div>
+
+          <a href="#emergency" class="stat-item stat-item--link">
+            <div class="stat-item__icon stat-item__icon--red" aria-hidden="true">
+              <svg class="icon icon--sm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <div>
+              <span class="stat-item__value">24/7</span>
+              <span class="stat-item__label">Rescue 161 Dispatch</span>
+            </div>
+          </a>
+
           <div class="stat-item">
-            <span class="stat-item__value">24/7</span>
-            <span class="stat-item__label">Rescue 161 Emergency Dispatch</span>
+            <div class="stat-item__icon stat-item__icon--amber" aria-hidden="true">
+              <svg class="icon icon--sm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <span class="stat-item__value">Mon–Fri</span>
+              <span class="stat-item__label">City Hall Hours (8 AM–5 PM)</span>
+            </div>
           </div>
-          <div class="stat-item">
-            <span class="stat-item__value">100%</span>
-            <span class="stat-item__label">Full Disclosure Open Governance</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-item__value">2026</span>
-            <span class="stat-item__label">Digital e-Concern &amp; Mobile App</span>
-          </div>
+
+          <a href="https://fdpp.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="stat-item stat-item--link">
+            <div class="stat-item__icon stat-item__icon--teal" aria-hidden="true">
+              <svg class="icon icon--sm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <div>
+              <span class="stat-item__value">FDPP</span>
+              <span class="stat-item__label">Full Disclosure Policy Portal</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
@@ -254,7 +284,7 @@
             <p class="section__kicker">Citizen Services</p>
             <h2 id="services-heading" class="section__title">Most Requested Online Services</h2>
             <p class="section__desc">
-              Direct, one-tap access to Marikina's top digital portals—no longer buried inside nested menus.
+              Access official online portals, documentary requirements, and public services offered by the City Government of Marikina.
             </p>
           </div>
           <button type="button" class="btn btn--outline-sm" id="reset-search-btn" hidden>Show All Services</button>
@@ -276,11 +306,11 @@
             </div>
             <h3 class="service-card__title">Online Payment &amp; Property Tax</h3>
             <p class="service-card__desc">
-              Print your Real Property Statement of Account (SOA), settle Real Property Tax (RPT) online, and claim prompt-payment discounts.
+              Print your Real Property Statement of Account (SOA), settle Real Property Tax (RPT) online, and verify prompt-payment discount eligibility.
             </p>
             <a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="card-link">
               Proceed to Online Payment
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
 
@@ -297,15 +327,15 @@
             </div>
             <h3 class="service-card__title">Business Portal &amp; BPLO</h3>
             <p class="service-card__desc">
-              Apply for new business permits, complete annual renewals, and track Business Permits and Licensing Office applications online.
+              Apply for new business permits, process annual renewals, and track Business Permits and Licensing Office applications online.
             </p>
             <a href="https://bplo.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="card-link">
               Open BPLO Business Portal
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
 
-          <article class="service-card" data-keywords="e-concern report issue mobile app concern feedback complaint">
+          <article class="service-card" data-keywords="e-concern alagang marikina report issue mobile app concern feedback complaint">
             <div class="service-card__top">
               <div class="service-card__icon service-card__icon--indigo" aria-hidden="true">
                 <svg class="icon icon--md" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -314,15 +344,15 @@
                   <line x1="8" y1="13" x2="13" y2="13"/>
                 </svg>
               </div>
-              <span class="pill-badge pill-badge--indigo">2026 Digital</span>
+              <span class="pill-badge pill-badge--indigo">e-Concern</span>
             </div>
-            <h3 class="service-card__title">Marikina e-Concern &amp; App</h3>
+            <h3 class="service-card__title">Marikina e-Concern &amp; Alagang Marikina</h3>
             <p class="service-card__desc">
-              Submit neighborhood concerns with photo attachments, receive timestamped tracking confirmations, and access all-in-one mobile city services.
+              Report local concerns with photo attachments via e-Concern, or book city services and settle fees through the Alagang Marikina mobile app.
             </p>
-            <a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Submit a Public Concern
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            <a href="https://econcern.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="card-link">
+              Open Marikina e-Concern
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
 
@@ -340,15 +370,15 @@
             </div>
             <h3 class="service-card__title">Downloadable Forms &amp; LCR</h3>
             <p class="service-card__desc">
-              Download official PDF forms for Local Civil Registry requests, building clearances, and city hall applications ahead of your visit.
+              Download official PDF forms for Local Civil Registry requests, building clearances, and city hall applications prior to your visit.
             </p>
             <a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="card-link">
               Browse Official Forms
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
 
-          <article class="service-card" data-keywords="citizens charter requirements fees turnaround steps transparency">
+          <article class="service-card" data-keywords="citizens charter requirements fees turnaround steps transparency arta">
             <div class="service-card__top">
               <div class="service-card__icon service-card__icon--slate" aria-hidden="true">
                 <svg class="icon icon--md" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -361,11 +391,11 @@
             </div>
             <h3 class="service-card__title">Citizen's Charter</h3>
             <p class="service-card__desc">
-              Check exact documentary requirements, step-by-step procedures, official fees, and processing turnaround times for every city office.
+              Review documentary requirements, step-by-step procedures, official fees, and processing times for City Government offices.
             </p>
             <a href="https://www.marikina.gov.ph/citizens-charter" target="_blank" rel="noopener noreferrer" class="card-link">
               Read Citizen's Charter
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
 
@@ -382,11 +412,11 @@
             </div>
             <h3 class="service-card__title">Health &amp; Laboratory Services</h3>
             <p class="service-card__desc">
-              View schedules, barangay health center contacts, and affordable citizen fees at the Marikina City Diagnostic Laboratory.
+              View operating schedules, barangay health center contacts, and official diagnostic fees from the Marikina City Health Office.
             </p>
             <a href="#advisories" class="card-link">
-              Check Health Advisories
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              View Health Advisories
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
         </div>
@@ -400,7 +430,7 @@
             <p class="section__kicker">Official Announcements</p>
             <h2 id="advisories-heading" class="section__title">City Advisories &amp; Ordinances</h2>
             <p class="section__desc">
-              Clean, filterable public updates with descriptive links and clear dates—replacing the cluttered all-caps notice feed.
+              Official ordinances, Sangguniang Panlungsod resolutions, public advisories, and announcements from the Public Information Office.
             </p>
           </div>
 
@@ -413,11 +443,11 @@
         </div>
 
         <div class="advisory-grid" id="advisory-list">
-          <article class="advisory-card" data-category="advisory">
+          <article class="advisory-card advisory-card--indigo" data-category="advisory">
             <div class="advisory-card__meta">
               <span class="tag tag--indigo">
                 <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-                Digital Launch
+                City Announcement
               </span>
               <time datetime="2026-12-08" class="meta-date">
                 <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
@@ -425,18 +455,18 @@
               </time>
             </div>
             <h3 class="advisory-card__title">
-              Marikina Launches All-in-One Citizen Mobile App
+              City Government Launches "Alagang Marikina" Mobile Application
             </h3>
             <p class="advisory-card__excerpt">
-              Mayor Maan Teodoro unveils Marikina's unified digital mobile app connecting residents directly to city services, advisories, and public concern reporting.
+              The centralized mobile platform enables residents to book city services and health consultations, pay fees online, and report neighborhood concerns.
             </p>
-            <a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Learn about the Marikina mobile app
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            <a href="https://alagangmarikina.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+              Visit Alagang Marikina Portal
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
 
-          <article class="advisory-card" data-category="ordinance">
+          <article class="advisory-card advisory-card--blue" data-category="ordinance">
             <div class="advisory-card__meta">
               <span class="tag tag--blue">
                 <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
@@ -451,15 +481,15 @@
               Proposed 10% Prompt-Payment Discount for Real Property Tax
             </h3>
             <p class="advisory-card__excerpt">
-              Proposed ordinance amending Section 1 of Ordinance No. 179, Series of 2022 to grant a 10% discount for timely real property tax payments.
+              Proposed ordinance further amending Section 1 of Ordinance No. 179, Series of 2022 to grant a 10% prompt-payment discount for Real Property Taxes.
             </p>
             <a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Read full tax discount ordinance
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              Read Tax Discount Ordinance
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
 
-          <article class="advisory-card" data-category="advisory">
+          <article class="advisory-card advisory-card--amber" data-category="advisory">
             <div class="advisory-card__meta">
               <span class="tag tag--amber">
                 <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
@@ -474,15 +504,15 @@
               Resolution No. 109, Series of 2025 — Disaster Response Guidelines
             </h3>
             <p class="advisory-card__excerpt">
-              Official Sangguniang Panlungsod resolution detailing citywide calamity response protocols, river monitoring, and resident relief coordination.
+              Sangguniang Panlungsod resolution detailing citywide disaster response protocols, river water-level monitoring, and resident relief coordination.
             </p>
             <a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Read Resolution No. 109 details
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              Read Resolution No. 109
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
 
-          <article class="advisory-card" data-category="health">
+          <article class="advisory-card advisory-card--green" data-category="health">
             <div class="advisory-card__meta">
               <span class="tag tag--green">
                 <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
@@ -497,11 +527,11 @@
               Marikina City Diagnostic &amp; Medical Arts Laboratory Fees
             </h3>
             <p class="advisory-card__excerpt">
-              Check available diagnostic tests, clinic hours, and updated citizen fee schedule at the Marikina City Diagnostic and Medical Arts Laboratory.
+              Official list of available diagnostic tests, clinic hours, and updated service fees at the Marikina City Diagnostic and Medical Arts Laboratory.
             </p>
             <a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="card-link">
-              View laboratory test fees
-              <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              View Laboratory Test Fees
+              <svg class="icon icon--xs card-link__arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
           </article>
         </div>
@@ -514,7 +544,7 @@
           <p class="section__kicker">Discover Our City</p>
           <h2 id="landmarks-heading" class="section__title">Life &amp; Heritage in Marikina</h2>
           <p class="section__desc">
-            From riverside greenways to world-famous shoemaking heritage and public athletic facilities, explore the landmarks that define our city.
+            Explore civic landmarks, riverside greenways, cultural heritage institutions, and public athletic facilities across Marikina City.
           </p>
         </div>
 
@@ -530,7 +560,7 @@
                 loading="lazy"
                 decoding="async"
               >
-              <span class="landmark-card__badge">Eco-Greenway</span>
+              <span class="landmark-card__badge">Public Park</span>
             </div>
             <figcaption class="landmark-card__body">
               <span class="landmark-card__loc">
@@ -539,7 +569,7 @@
               </span>
               <h3 class="landmark-card__title">Marikina River Park</h3>
               <p class="landmark-card__desc">
-                Award-winning riverside promenade featuring dedicated bikeways, jogging trails, and flood-monitoring stations.
+                Riverside parkway featuring dedicated bike lanes, pedestrian jogging trails, open amphitheaters, and flood-monitoring stations.
               </p>
             </figcaption>
           </figure>
@@ -564,7 +594,7 @@
               </span>
               <h3 class="landmark-card__title">Marikina Shoe Museum</h3>
               <p class="landmark-card__desc">
-                Celebrating generations of master Filipino shoemakers and Marikina's proud craftsmanship legacy.
+                Preserving generations of Filipino shoemaking craftsmanship and honoring Marikina's heritage as the Shoe Capital of the Philippines.
               </p>
             </figcaption>
           </figure>
@@ -589,7 +619,7 @@
               </span>
               <h3 class="landmark-card__title">Marikina Sports Center</h3>
               <p class="landmark-card__desc">
-                Community sports hub with an Olympic-size swimming pool, track oval, and arena for public wellness events.
+                Public athletic complex featuring an Olympic-size swimming pool, rubberized track oval, and indoor arena for community sports.
               </p>
             </figcaption>
           </figure>
@@ -601,10 +631,10 @@
       <div class="container">
         <div class="section__header section__header--split">
           <div>
-            <p class="section__kicker">Direct Hotlines</p>
+            <p class="section__kicker">Official Contacts</p>
             <h2 id="directory-heading" class="section__title">City Hall &amp; Health Directory</h2>
             <p class="section__desc">
-              Organized into clean tabs instead of a dense multi-page phone table. Tap any number to call directly.
+              Official telephone numbers of City Hall departments, public health facilities, and public safety offices. Select any number to dial.
             </p>
           </div>
 
@@ -617,88 +647,142 @@
 
         <div class="directory-panel" id="panel-cityhall" role="tabpanel" aria-labelledby="tab-cityhall">
           <div class="directory-grid">
-            <div class="dir-card">
+            <a href="tel:+63286461634" class="dir-card">
               <span class="dir-card__name">Office of the City Mayor</span>
-              <a href="tel:+63286461634" class="dir-card__tel">(02) 8646-1634</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8646-1634
+              </span>
+            </a>
+            <a href="tel:+63282441800" class="dir-card">
               <span class="dir-card__name">Business Permits &amp; Licensing (BPLO)</span>
-              <a href="tel:+63282441800" class="dir-card__tel">(02) 8244-1800 / 8646-2354</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8244-1800 / 8646-2354
+              </span>
+            </a>
+            <a href="tel:+63286829571" class="dir-card">
               <span class="dir-card__name">City Treasury Office</span>
-              <a href="tel:+63286829571" class="dir-card__tel">(02) 8682-9571 / 8646-1623</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8682-9571 / 8646-1623
+              </span>
+            </a>
+            <a href="tel:+63286460373" class="dir-card">
               <span class="dir-card__name">Local Civil Registry (LCR)</span>
-              <a href="tel:+63286460373" class="dir-card__tel">(02) 8646-0373</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8646-0373
+              </span>
+            </a>
+            <a href="tel:+63286591956" class="dir-card">
               <span class="dir-card__name">Senior Citizen Affairs (OSCA)</span>
-              <a href="tel:+63286591956" class="dir-card__tel">(02) 8659-1956</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8659-1956
+              </span>
+            </a>
+            <a href="tel:+63286466451" class="dir-card">
               <span class="dir-card__name">Public Information Office (PIO)</span>
-              <a href="tel:+63286466451" class="dir-card__tel">(02) 8646-6451</a>
-            </div>
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8646-6451
+              </span>
+            </a>
           </div>
         </div>
 
         <div class="directory-panel" id="panel-health" role="tabpanel" aria-labelledby="tab-health" hidden>
           <div class="directory-grid">
-            <div class="dir-card">
+            <a href="tel:+63289971108" class="dir-card">
               <span class="dir-card__name">Marikina City Health Office</span>
-              <a href="tel:+63289971108" class="dir-card__tel">(02) 8997-1108 / 8942-2359</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8997-1108 / 8942-2359
+              </span>
+            </a>
+            <a href="tel:+63289420055" class="dir-card">
               <span class="dir-card__name">Amang Rodriguez Memorial Medical Center</span>
-              <a href="tel:+63289420055" class="dir-card__tel">(02) 8942-0055</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8942-0055
+              </span>
+            </a>
+            <a href="tel:+63289420831" class="dir-card">
               <span class="dir-card__name">City Diagnostic Laboratory Section</span>
-              <a href="tel:+63289420831" class="dir-card__tel">(02) 8942-0831</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8942-0831
+              </span>
+            </a>
+            <a href="tel:+63289971021" class="dir-card">
               <span class="dir-card__name">Animal Bite Treatment Center</span>
-              <a href="tel:+63289971021" class="dir-card__tel">(02) 8997-1021</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8997-1021
+              </span>
+            </a>
+            <a href="tel:+63289976547" class="dir-card">
               <span class="dir-card__name">Health Zone &amp; Dental Clinic</span>
-              <a href="tel:+63289976547" class="dir-card__tel">(02) 8997-6547</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8997-6547
+              </span>
+            </a>
+            <a href="tel:+63289424706" class="dir-card">
               <span class="dir-card__name">Marikina Eye Center</span>
-              <a href="tel:+63289424706" class="dir-card__tel">(02) 8942-4706</a>
-            </div>
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8942-4706
+              </span>
+            </a>
           </div>
         </div>
 
         <div class="directory-panel" id="panel-safety" role="tabpanel" aria-labelledby="tab-safety" hidden>
           <div class="directory-grid">
-            <div class="dir-card">
+            <a href="tel:161" class="dir-card">
               <span class="dir-card__name">Marikina Rescue 161 (Direct)</span>
-              <a href="tel:161" class="dir-card__tel">Dial 161</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Dial 161
+              </span>
+            </a>
+            <a href="tel:+63286829572" class="dir-card">
               <span class="dir-card__name">Office of Public Safety &amp; Security (OPSS)</span>
-              <a href="tel:+63286829572" class="dir-card__tel">(02) 8682-9572</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8682-9572
+              </span>
+            </a>
+            <a href="tel:+63286461631" class="dir-card">
               <span class="dir-card__name">Marikina Police Station</span>
-              <a href="tel:+63286461631" class="dir-card__tel">(02) 8646-1631</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8646-1631
+              </span>
+            </a>
+            <a href="tel:+63289333076" class="dir-card">
               <span class="dir-card__name">Marikina Fire Department</span>
-              <a href="tel:+63289333076" class="dir-card__tel">(02) 8933-3076</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8933-3076
+              </span>
+            </a>
+            <a href="tel:+63286587849" class="dir-card">
               <span class="dir-card__name">City Environmental Mgmt. (CEMO)</span>
-              <a href="tel:+63286587849" class="dir-card__tel">(02) 8658-7849</a>
-            </div>
-            <div class="dir-card">
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8658-7849
+              </span>
+            </a>
+            <a href="tel:+63286462731" class="dir-card">
               <span class="dir-card__name">MIS &amp; Citizen Call Center</span>
-              <a href="tel:+63286462731" class="dir-card__tel">(02) 8646-2731</a>
-            </div>
+              <span class="dir-card__tel">
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (02) 8646-2731
+              </span>
+            </a>
           </div>
         </div>
       </div>
@@ -729,16 +813,36 @@
               <p class="section__kicker">Open Governance</p>
               <h2 id="transparency-heading" class="section__title">Transparency &amp; Public Accountability</h2>
               <p class="section__desc">
-                In compliance with Philippine open-governance standards, inspect verified Full Disclosure financial reports, Bids and Awards notices, and the Citizen's Charter.
+                In compliance with the DILG Full Disclosure Policy and Republic Act No. 11032, view city financial reports, Bids and Awards Committee (BAC) notices, and the Citizen's Charter.
               </p>
             </div>
           </div>
 
           <ul class="pill-links">
-            <li><a href="https://fdpp.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="pill-link">Full Disclosure Portal</a></li>
-            <li><a href="https://www.marikina.gov.ph/citizens-charter" target="_blank" rel="noopener noreferrer" class="pill-link">Citizen's Charter</a></li>
-            <li><a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="pill-link">Bids &amp; Awards (BAC)</a></li>
-            <li><a href="https://www.marikina.gov.ph/contact-us" target="_blank" rel="noopener noreferrer" class="pill-link">Full Barangay Directory</a></li>
+            <li>
+              <a href="https://fdpp.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="pill-link">
+                Full Disclosure Portal
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.marikina.gov.ph/citizens-charter" target="_blank" rel="noopener noreferrer" class="pill-link">
+                Citizen's Charter
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="pill-link">
+                Bids &amp; Awards (BAC)
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.marikina.gov.ph/contact-us" target="_blank" rel="noopener noreferrer" class="pill-link">
+                Full Barangay Directory
+                <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </li>
           </ul>
         </div>
       </div>
@@ -750,7 +854,7 @@
           <p class="section__kicker section__kicker--light">Disaster Preparedness</p>
           <h2 id="emergency-heading" class="section__title section__title--light">Marikina Rescue 161 Emergency Hotlines</h2>
           <p class="section__desc section__desc--light">
-            Tap any number below on your mobile phone to call immediately, or copy the hotline to share with family and neighbors.
+            For medical, fire, flood, and disaster emergencies within Marikina City, call Rescue 161 immediately or copy any official hotline below.
           </p>
         </div>
 
@@ -768,7 +872,7 @@
             <p class="hotline-card__sub">Direct Marikina City Emergency Line</p>
             <button type="button" class="btn btn--ghost-sm" data-copy="161">
               <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-              Copy Number
+              <span>Copy Number</span>
             </button>
           </div>
 
@@ -783,7 +887,7 @@
             <p class="hotline-card__sub">Also: 8646-2437 · 8646-2438 · 8646-0427</p>
             <button type="button" class="btn btn--ghost-sm" data-copy="0286462436">
               <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-              Copy Landline
+              <span>Copy Landline</span>
             </button>
           </div>
 
@@ -799,7 +903,7 @@
             <p class="hotline-card__sub">Smart: 0928-559-3341 · 0998-997-0115</p>
             <button type="button" class="btn btn--ghost-sm" data-copy="09175842168">
               <svg class="icon icon--xs" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-              Copy Mobile
+              <span>Copy Mobile</span>
             </button>
           </div>
         </div>
@@ -868,8 +972,8 @@
         <ul class="footer__list">
           <li><a href="https://www.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="footer__link">Original Marikina Website</a></li>
           <li><a href="https://bplo.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="footer__link">BPLO Business Portal</a></li>
+          <li><a href="https://econcern.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="footer__link">Marikina e-Concern</a></li>
           <li><a href="https://fdpp.marikina.gov.ph/" target="_blank" rel="noopener noreferrer" class="footer__link">Full Disclosure Portal</a></li>
-          <li><a href="https://www.facebook.com/MarikinaPIO" target="_blank" rel="noopener noreferrer" class="footer__link">Marikina PIO Official Page</a></li>
           <li><a href="https://www.gov.ph/" target="_blank" rel="noopener noreferrer" class="footer__link">GOV.PH Portal</a></li>
         </ul>
       </div>
@@ -877,7 +981,7 @@
 
     <div class="footer__bottom">
       <div class="container footer__bottom-inner">
-        <p>&copy; 2026 City Government of Marikina — Accessible Redesign Prototype (Academic Lab Activity). Landmark photos: Wikimedia Commons (CC BY-SA 4.0).</p>
+        <p>&copy; 2026 City Government of Marikina. All Rights Reserved. | Academic Web Redesign Prototype · Photos: Wikimedia Commons (CC BY-SA 4.0).</p>
         <a href="#top" class="footer__link">Back to top ↑</a>
       </div>
     </div>
