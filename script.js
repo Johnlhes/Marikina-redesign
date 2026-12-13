@@ -1,4 +1,3 @@
-// Accessible Mobile Navigation & Interactive Enhancements
 (function () {
   const navToggle = document.getElementById('nav-toggle');
   const primaryNav = document.getElementById('primary-nav');
@@ -26,7 +25,67 @@
     });
   }
 
-  // Advisory Category Filter
+  const searchForm = document.getElementById('service-search-form');
+  const searchInput = document.getElementById('service-search');
+  const serviceCards = document.querySelectorAll('#services-grid .service-card');
+  const searchStatus = document.getElementById('search-status');
+  const resetSearchBtn = document.getElementById('reset-search-btn');
+  const servicesSection = document.getElementById('services');
+
+  const applyServiceFilter = (rawQuery, shouldScroll) => {
+    const query = rawQuery.trim().toLowerCase();
+    let visibleCount = 0;
+
+    serviceCards.forEach((card) => {
+      const text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      const matches = !query || text.includes(query);
+      card.hidden = !matches;
+      if (matches) visibleCount += 1;
+    });
+
+    if (query) {
+      if (searchStatus) {
+        searchStatus.textContent = visibleCount
+          ? `Showing ${visibleCount} service${visibleCount === 1 ? '' : 's'} matching "${rawQuery.trim()}".`
+          : `No services matched "${rawQuery.trim()}". Try "tax", "business", "e-Concern", or "health".`;
+      }
+      if (resetSearchBtn) resetSearchBtn.hidden = false;
+    } else {
+      if (searchStatus) searchStatus.textContent = '';
+      if (resetSearchBtn) resetSearchBtn.hidden = true;
+    }
+
+    if (shouldScroll && servicesSection) {
+      servicesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  if (searchForm && searchInput) {
+    searchForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      applyServiceFilter(searchInput.value, true);
+    });
+
+    searchInput.addEventListener('input', () => {
+      applyServiceFilter(searchInput.value, false);
+    });
+  }
+
+  document.querySelectorAll('[data-quick-search]').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const term = chip.dataset.quickSearch || '';
+      if (searchInput) searchInput.value = term;
+      applyServiceFilter(term, true);
+    });
+  });
+
+  if (resetSearchBtn) {
+    resetSearchBtn.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      applyServiceFilter('', false);
+    });
+  }
+
   const filterButtons = document.querySelectorAll('.filter-btn');
   const advisoryCards = document.querySelectorAll('.advisory-card');
 
@@ -47,7 +106,25 @@
     });
   });
 
-  // Tap-to-Copy Emergency Hotline with Screen-Reader Live Announcement
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const directoryPanels = document.querySelectorAll('.directory-panel');
+
+  tabButtons.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const targetId = tab.getAttribute('aria-controls');
+
+      tabButtons.forEach((btn) => {
+        const active = btn === tab;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+
+      directoryPanels.forEach((panel) => {
+        panel.hidden = panel.id !== targetId;
+      });
+    });
+  });
+
   const copyStatus = document.getElementById('copy-status');
   document.querySelectorAll('[data-copy]').forEach((button) => {
     button.addEventListener('click', async () => {
